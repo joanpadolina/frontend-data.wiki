@@ -1,0 +1,28 @@
+# Introductie
+
+Frontend Data laatste twee weken in Leiden en dat betekent natuurlijk interactie en animaties maken van de data die verzameld is vanuit de thesaurus! 
+
+## Brainstorming
+
+Er zijn een paar dingen die ik wilde bereiken tijdens de laatste twee weken. Ik wil namelijk een betekenisvolle interactie en animatie maken waar je de emotionele waarde aanraak van de bezoekers.
+
+1e idee:
+
+Een kaart laten zien waarbij je op kan klikken en de foto's kan zien van de continent die aan geklikt is want je weet wat ze zeggen..
+
+## "A picture is worth a thousand words"
+
+Maar dit was niet persoonlijk genoeg. Wat kan er nog meer zijn??
+
+Portretten?
+
+Studioportretten..
+
+Familie portretten!
+
+* Ja *
+
+Portretten kennen we allemaal we hebben thuis vast wel een fotoalbum liggen waar je voor moest poseren. De collectie van wereldculturen heeft dit ook al je zoekt op "studioportret".
+
+
+
