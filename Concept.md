@@ -24,5 +24,6 @@ Familie portretten!
 
 Portretten kennen we allemaal we hebben thuis vast wel een fotoalbum liggen waar je voor moest poseren. De collectie van wereldculturen heeft dit ook al je zoekt op "studioportret".
 
+![schetsen](https://github.com/joanpadolina/frontend-data/blob/master/wiki%20assets/schetsen%20brainstorm.png)
 
-
+In mijn schets is het dus nog niet helemaal duidelijk welke kan ik op wil. Om het makkelijk voor mezelf te maken wil ik een barchart maken die aangeeft hoeveel fototypes er zijn in het tropenmuseum.
