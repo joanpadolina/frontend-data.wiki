@@ -68,3 +68,7 @@ Waar ik tegenaan gaat lopen is de manier hoe ik dit wil filteren. De data staat 
 Laures is begonnen met een college met een barchart en hoe je het beste manier D3.nest kan gebruiken.
 
 
+## Vrijdag
+
+https://www.youtube.com/watch?v=6Xynj_pBybc
+
