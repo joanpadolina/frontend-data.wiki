@@ -1,4 +1,4 @@
-# ...
+# ... pijnlijk
 
 Het is een lang proces geweest met D3. Ik kon er gewoon niet begrijpen wat er gebeurde en vooral ook hoe! het gebeurde. Er zijn zoveel dingen die je maar net moet weten om een visualisatie te maken. Je kan ook uren bezig zijn en steeds niet kunnen zien omdat je bijvoorbeeld nooit een groep heb ge-`.append`.
 
@@ -14,7 +14,7 @@ Wel plus punt voor mezelf is dat ik eigenlijk 90% van de tijd zelf dingen heb op
 
 Uiteindelijk heb ik het proces vertraagd door steeds te wisselen van ideeën en ik niet goed heb onderzocht welke mogelijkheden ik allemaal.
 
-# ... 
+# ... ik zie het licht
 
 Het is niet verkeerd om groot te dromen want ik wilde eerste een gekke plot maken die met elkaar verbonden is maar gaf dit al op zodra ik zag hoe ik gewikkeld het werdt voor mezelf. Een paar keer opnieuw beginnen is niet erg. Maar maak wel iets waar je uiteindelijk wel trots op ben.
 
