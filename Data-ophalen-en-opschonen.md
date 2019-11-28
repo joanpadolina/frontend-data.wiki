@@ -60,4 +60,4 @@ Als dit allemaal lukt ziet de console.log er zo uit:
 
 ### Nu kan ik mijn data gebruiken voor het maken van een D3 visualisatie!
 
-# [Ga verder naar D3 basis]()
+# [Ga verder naar D3 basis](https://github.com/joanpadolina/frontend-data/wiki/D3-barchart)
