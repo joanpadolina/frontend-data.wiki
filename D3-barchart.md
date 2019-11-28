@@ -99,4 +99,6 @@ Wat ik hier doe is data binden met de juiste groep. Eerste groep (de hoofdgroep)
 
 De volgende stap zou nu daadwerkelijk de data gebruiken om de `rect` te laten zien in de SVG die in het html zit.
 
-# [Volgende process het maken van de chart](https://github.com/joanpadolina/frontend-data/wiki/D3-inspiratie-en-aanpassingen) uit inspiratie en hier de aanpassingen weergegeven.
+# [Volgende process het maken van de chart](https://github.com/joanpadolina/frontend-data/wiki/D3-inspiratie-en-aanpassingen)
+
+Uit inspiratie en hier de aanpassingen weergegeven.
