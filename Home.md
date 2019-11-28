@@ -6,7 +6,7 @@ Deze wiki is een versterking van de ReadME waar er in details wordt aangeven hoe
 
 Dit project maakt gebruik van D3.js om de uiteindelijk visualisatie te maken.
 
-## Inhoudsopageve
+## Inhoudsopgave
 
 1. [Concept]()
 1. [Data ophalen en schoonmaken]()
