@@ -43,3 +43,60 @@ Vervolgens maak ik een nieuwe `chart` waarbij ik de svg een group meegeeft een h
 		.scale(yScale)
 ```
 
+`d3.scaleOrdinal` 
+
+Hier geeft je verschillende values die je terug kan vragen en gebruiken. In dit project gebruik is het om door een kleurpalete tegaan en dit door geven met de waardes van continenten. 
+Dit is vooral handig als je verschillende categorieën hebt.
+
+```js
+d3.scaleOrdinal()
+        .domain(continentList)
+        .range(["#29A567", "#586BA4", "#ED4D6E", "#AED9E0", "#FECCBA"])
+```
+
+## Het maken van een groep
+
+Dit project gebruikt hoofdgroep met daarin zes groepen en in de zes groepen zijn de continenten die ik ophaal. 
+
+![groep](https://i.imgur.com/93aXb7r.png)
+
+In dit voorbeeld hierboven heb ik uitgetekend hoe de eerste opzet van D3 is. De groepen zijn in elkaar genest.
+
+```js
+
+    // één grote groep aan maken
+    let category = g.append('g')
+        .selectAll('g')
+        .data(nestedCategory)
+
+    // binnen de grote groep 5 subgroepen
+    let categoryEnter = category
+        .enter()
+        .append('g')
+        .attr('transform', d => {
+            return `translate(${x0(d.category)},0)`
+        })
+        .attr('class', 'category')
+
+    // rechthoeken en de data
+    let rect = categoryEnter.selectAll('rect')
+        .data(d => d.values)
+
+    let rectEnter = rect
+        .enter()
+        .append('rect')
+        .attr('class', 'bar')
+        .attr('y', height)
+        .attr('width', x0.bandwidth())
+        .attr('height', 0)
+```
+
+Groep in een groep.
+
+Wat ik hier doe is data binden met de juiste groep. Eerste groep (de hoofdgroep) is dus al mijn geneste data en verder in de groep voeg ik een andere data waarde aan.
+
+## dit is vooral handing als je iets vergelijkt die bij hetzelfde categorie moeten horen.
+
+De volgende stap zou nu daadwerkelijk de data gebruiken om de `rect` te laten zien in de SVG die in het html zit.
+
+# [Volgende process het maken van de chart](https://github.com/joanpadolina/frontend-data/wiki/D3-inspiratie-en-aanpassingen) uit inspiratie en hier de aanpassingen weergegeven.
