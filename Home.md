@@ -19,4 +19,4 @@ Dit project maakt gebruik van D3.js om de uiteindelijk visualisatie te maken.
 1. [Bronnenlijst]()
 
 
-![Gif](https://github.com/joanpadolina/frontend-data/blob/master/wiki%20assets/barchart-gif.gif)
+![Gif]([Reflectie](https://github.com/joanpadolina/frontend-data/wiki/Reflectie))
