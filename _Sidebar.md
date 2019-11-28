@@ -17,3 +17,5 @@ Barchart proces en bevindingen tijdens het bouwen.
 1. [D3.tooltip](https://github.com/joanpadolina/frontend-data/wiki/Tooltip)
 
 1. [Reflectie](https://github.com/joanpadolina/frontend-data/wiki/Reflectie)
+
+1. [Logboek](https://github.com/joanpadolina/frontend-data/wiki/Logboek)
