@@ -27,3 +27,23 @@ Portretten kennen we allemaal we hebben thuis vast wel een fotoalbum liggen waar
 ![schetsen](https://github.com/joanpadolina/frontend-data/blob/master/wiki%20assets/schetsen%20brainstorm.png)
 
 In mijn schets is het dus nog niet helemaal duidelijk welke kan ik op wil. Om het makkelijk voor mezelf te maken wil ik een barchart maken die aangeeft hoeveel fototypes er zijn in het tropenmuseum.
+
+
+## Nieuwe schets
+
+![Schets](https://github.com/joanpadolina/frontend-data/blob/master/wiki%20assets/schets2.jpg)
+
+Deze schets geef iets meer waarheden in welke staat mijn code skills zitten. Ik heb gekozen om de landen per category te vergelijk hoe en wat.
+
+Dit is een simpel begrip voor de mensen die de chart zal zien. het lijk mij ook een oplossing die vrijwel geen uitleg nodig zal hebben om te begrijpen.
+
+## Wat heb ik nodig?
+
+Uit de data heb ik het volgende nodig:
+
+## Foto types 
+## De aantal fototypes 
+## De landen waar de foto types vandaan komen
+
+
+# [Ga verder naar data ophalen](https://github.com/joanpadolina/frontend-data/wiki/Data-ophalen-en-opschonen)
