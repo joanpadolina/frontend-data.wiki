@@ -41,9 +41,9 @@ Dit is een simpel begrip voor de mensen die de chart zal zien. het lijk mij ook 
 
 Uit de data heb ik het volgende nodig:
 
-## Foto types 
-## De aantal fototypes 
-## De landen waar de foto types vandaan komen
+## * Foto types 
+## * De aantal fototypes 
+## * De landen waar de foto types vandaan komen
 
 
 # [Ga verder naar data ophalen](https://github.com/joanpadolina/frontend-data/wiki/Data-ophalen-en-opschonen)
